@@ -42,7 +42,7 @@ st.markdown("""----------------------""")
     
 st.header("Projet Réalisé")
 st.write("cliquez sur le lien ci-dessous pour voir le projet")
-st.markdown("""http://localhost:8503/""")
+st.markdown("""https://projet-portfolio.streamlit.app/""")
     
         
     
